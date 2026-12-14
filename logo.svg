@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 40" overflow="visible" role="img" aria-labelledby="reforma-logo-title">
+  <title id="reforma-logo-title">ReForma</title>
+  <!-- Wordmark (design «Milk & Blue»): Bodoni Moda 500, italic blue "F" (forma). Inlined in the page, so it uses the web font. -->
+  <text x="0" y="31" font-family="Manrope, system-ui, sans-serif" font-weight="800" font-size="32" letter-spacing="-1.6" fill="#16233d">Re<tspan dx="-1" font-family="'Bodoni Moda', Didot, Georgia, serif" font-style="italic" font-weight="600" font-size="36" fill="#2c4a8c">F</tspan><tspan dx="-2.5">orma</text>
+</svg>
