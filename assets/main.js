@@ -48,6 +48,7 @@ function mountWidgets(utm) {
       const s = document.createElement('script');
       for (const a of old.attributes) s.setAttribute(a.name, a.value);
       s.text = old.text;
+      if (s.id) s.addEventListener('load', () => { if (document.readyState !== 'loading') document.dispatchEvent(new Event('StartWidget' + s.id)); });
       old.replaceWith(s);
     });
     slot.replaceChildren(...holder.childNodes);
